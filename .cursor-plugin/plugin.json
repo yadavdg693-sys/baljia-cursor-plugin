@@ -1,0 +1,37 @@
+{
+  "name": "baljia",
+  "displayName": "Baljia",
+  "version": "1.0.0",
+  "description": "Baljia builds a company from one idea. Connect one Baljia company to read its tasks, SEO, AI visibility and sales reports, build and change its website, set up agents with credit limits, and draft and publish content you approve.",
+  "author": {
+    "name": "Baljia"
+  },
+  "publisher": "Baljia AI Private Limited",
+  "homepage": "https://baljia.ai/connectors",
+  "repository": "https://github.com/yadavdg693-sys/baljia-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "baljia",
+    "company-os",
+    "website-builder",
+    "seo",
+    "ai-visibility",
+    "content",
+    "social-media",
+    "agents",
+    "automation",
+    "sales-pipeline",
+    "leads",
+    "marketing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "marketing",
+    "sales",
+    "website",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
