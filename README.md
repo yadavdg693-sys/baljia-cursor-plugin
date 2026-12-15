@@ -1,8 +1,8 @@
 # Baljia
 
-Cursor plugin that connects agents to [Baljia](https://baljia.ai) through Baljia's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Baljia AI is an AI employee for founders and small businesses. It helps teams build a website, improve visibility in Google and AI answers, and reach prospective customers within the owner's approval settings. See [Baljia AI](https://baljia.ai/about) and [current plans and trial limits](https://baljia.ai/pricing).
 
-Baljia builds a company from one idea: it names the company, builds the website, and runs marketing and sales work as tasks and agents. This plugin lets an agent work with one Baljia company you choose. It can read that company's tasks, sales pipeline, content calendar and saved search and AI visibility reports, and, when you ask, start work such as a website build, a fresh SEO check, a scheduled agent or a post to an account you connected.
+This Cursor plugin connects agents to the Baljia company you choose through Baljia's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server. It can read that company's tasks, sales pipeline, content calendar and saved search and AI visibility reports, and, when you ask, start work such as a website build, a fresh SEO check, a scheduled agent or a post to an account you connected.
 
 ## Install
 
